@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+PackageIdentifier: AaronDamy.Liaison
+PackageVersion: 1.15.0
+MinimumOSVersion: 10.0.17763.0
+InstallerType: nullsoft
+Scope: user
+UpgradeBehavior: install
+ReleaseDate: 2027-01-02
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/aarrronnnn/liaison-app/releases/download/v1.15.0/Liaison-Setup-1.15.0.exe
+  InstallerSha256: 66B0DEDAAE559D1B6A326BCA6131BEE4393EAA13AD3B6B67B27E05C3108ED23F
+ManifestType: installer
+ManifestVersion: 1.28.0
